@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    background:Url(https://i.pinimg.com/1200x/35/16/3a/35163a22ec21338a57114fed1a1b9286.jpg);
+    background-size: cover;      /* Agrandit l’image */
+    background-repeat: no-repeat; /* Empêche la répétition */
+    background-position: center; /* Centre l’image */
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Gloria Hallelujah', cursive;
+    
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    
+}
+
+
+body {
+    font-family: 'Gloria Hallelujah', cursive;
+
+}
+.title {
+    
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #9146FF; /* violet Twitch */
+    position: absolute;
+    top: 315px;
+    left: 45%;
+    transform: translateX(-50%);
+
+}
+
+.titletexte {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #9146FF; /* violet Twitch */
+    position: absolute;
+    top: 380px;
+    left: 45%;
+    transform: translateX(-50%);
+}
+
+
+.guest-valider {
+    font-size: 20px;
+    margin-bottom: 20px;
+     position: absolute;
+    top: 500px;
+    left: 45%;
+    transform: translateX(-50%);
+}
+
+
+.guest-regle {
+    font-size: 20px;
+    margin-bottom: 20px;
+     position: absolute;
+    top: 460px;
+    left: 45%;
+    transform: translateX(-50%);
+    
+}
+
+
+
